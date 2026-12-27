@@ -1,0 +1,5 @@
+numpy<3
+scipy
+pillow
+zarr>=3,<4
+numcodecs

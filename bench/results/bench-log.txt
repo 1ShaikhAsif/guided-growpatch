@@ -1,0 +1,1302 @@
+[   0.0 min] processors 4 free disk 2683 GB
+--- download the benchmark (0, 2 s)
+
+--- pin the version (0, 0 s)
+
+--- install the benchmark (0, 13 s)
+torch 2.10.0+cpu cuda False
+done: source /tmp/bench/repo/.venv/bin/activate
+warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+Using CPython 3.13.18 interpreter at: /usr/bin/python3
+Creating virtual environment at: .venv
+Activate with: source .venv/bin/activate
+Resolved 10 packages in 344ms
+Downloading setuptools (1.2MiB)
+Downloading sympy (6.0MiB)
+Downloading networkx (2.0MiB)
+ Downloaded setuptools
+Downloading torch (180.2MiB)
+ Downloaded networkx
+ Downloaded sympy
+ Downloaded torch
+Prepared 10 packages in 2.95s
+Installed 10 packages in 268ms
+ + filelock==4.6.1
+ + fsspec==2026.9.0
+ + jinja2==3.1.6
+ + markupsafe==3.0.3
+ + mpmath==1.3.0
+ + networkx==3.7
+ + setuptools==78.1.0
+ + sympy==1.14.0
+ + torch==2.10.0+cpu
+ + typing-extensions==4.16.0
+Resolved 17 packages in 301ms
+Downloading pygments (1.2MiB)
+Downloading scipy (33.7MiB)
+Downloading pillow (6.6MiB)
+Downloading numcodecs (1.4MiB)
+Downloading imagecodecs (26.8MiB)
+Downloading numpy (15.9MiB)
+ Downloaded pygments
+ Downloaded numcodecs
+ Downloaded pillow
+ Downloaded numpy
+ Downloaded imagecodecs
+ Downloaded scipy
+Prepared 16 packages in 1.13s
+Installed 16 packages in 46ms
+ + donfig==0.8.1.post1
+ + google-crc32c==1.9.1
+ + imagecodecs==2026.8.16
+ + iniconfig==2.3.1
+ + msgspec==0.23.0
+ + numcodecs==0.17.0
+ + numpy==2.5.3
+ + packaging==26.4
+ + pillow==12.3.0
+ + pluggy==1.7.0
+ + pygments==2.21.1
+ + pytest==9.1.1
+ + pyyaml==6.0.3
+ + scipy==1.18.1
+ + tifffile==2026.9.20
+ + zarr==3.4.0
+Resolved 1 package in 7ms
+   Building surfnet @ file:///tmp/bench/repo
+      Built surfnet @ file:///tmp/bench/repo
+Prepared 1 package in 1.54s
+Installed 1 package in 1ms
+ + surfnet==1.0.0 (from file:///tmp/bench/repo)
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[   0.2 min] benchmark installed
+--- install VC3D (0, 24 s)
+VC3D release pinned: https://github.com/ScrollPrize/villa/releases/download/vc3d-archive-latest-454931750/VC3D-e5707e4-2026-11-23-linux-x86_64.AppImage
+Allowed options:
+  -h [ --help ]           produce help message
+  -v [ --volume ] arg     OME-Zarr volume path
+VC3D_READY /tmp/bench/vc3d/squashfs-root/AppRun
+
+[   0.6 min] VC3D installed
+--- copy the direction grids (0, 209 s)
+tions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/004123.jpg /tmp/bench/grids/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/004123.jpg
+cp s3://vesuvius-challenge-open-data/PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/003747.jpg /tmp/bench/grids/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/003747.jpg
+cp s3://vesuvius-challenge-open-data/PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/002600.jpg /tmp/bench/grids/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/002600.jpg
+cp s3://vesuvius-challenge-open-data/PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/002018.jpg /tmp/bench/grids/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/002018.jpg
+cp s3://vesuvius-challenge-open-data/PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/003361.jpg /tmp/bench/grids/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/003361.jpg
+cp s3://vesuvius-challenge-open-data/PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/002401.jpg /tmp/bench/grids/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/002401.jpg
+cp s3://vesuvius-challenge-open-data/PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/001447.jpg /tmp/bench/grids/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/001447.jpg
+cp s3://vesuvius-challenge-open-data/PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/003547.jpg /tmp/bench/grids/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/003547.jpg
+cp s3://vesuvius-challenge-open-data/PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/001636.jpg /tmp/bench/grids/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/001636.jpg
+cp s3://vesuvius-challenge-open-data/PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/003164.jpg /tmp/bench/grids/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/003164.jpg
+cp s3://vesuvius-challenge-open-data/PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/002982.jpg /tmp/bench/grids/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/yz_img/002982.jpg
+
+[   4.1 min] direction grids ready: 34397 files; free disk 2670 GB
+--- build the dev cases (0, 624 s)
+0139_w050: model grid (1044, 762), spacing 12.52 vox, 2 shared locations; locations per case [2]
+0139_w051: model grid (1488, 1888), spacing 11.44 vox, 2 shared locations; locations per case [2]
+0139_w052: model grid (1513, 1922), spacing 11.87 vox, 2 shared locations; locations per case [2]
+0139_w053: model grid (1466, 2037), spacing 11.39 vox, 2 shared locations; locations per case [2]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  11.0 min] dev cases built: 32
+--- build the ctx cases (0, 651 s)
+0139_w056: model grid (1412, 1915), spacing 13.36 vox, 3 shared locations; locations per case [3]
+0139_w057: model grid (1493, 1924), spacing 11.96 vox, 3 shared locations; locations per case [3]
+0139_w058: model grid (1475, 1943), spacing 12.42 vox, 3 shared locations; locations per case [3]
+0139_w059: model grid (1422, 1970), spacing 12.66 vox, 3 shared locations; locations per case [3]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  11.5 min] ctx cases built: 72
+--- build the main cases (0, 1195 s)
+0139_w056: model grid (1412, 1915), spacing 13.36 vox, 3 shared locations; locations per case [3]
+0139_w057: model grid (1493, 1924), spacing 11.96 vox, 3 shared locations; locations per case [3]
+0139_w058: model grid (1475, 1943), spacing 12.42 vox, 3 shared locations; locations per case [3]
+0139_w059: model grid (1422, 1970), spacing 12.66 vox, 3 shared locations; locations per case [3]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  20.6 min] main cases built: 204
+[  20.6 min] cases: practice 26 test 44 other 36
+[  20.6 min] self-check on one small case: 0139_w059__04_extend_side_k40_s40__L0
+--- plain 0139_w059__04_extend_side_k40_s40__L0 (0, 25 s)
+G 0139_w059__04_extend_side_k40_s40__L0: ok 22 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__04_extend_side_k40_s40__L0 (0, 68 s)
+0139_w059__04_extend_side_k40_s40__L0: done in 65 s, growing 42 s; agreed part by round [1.0], on-map part [1.0]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  22.1 min] plain GrowPatch on that case: published 88.06 here 88.06
+[  22.1 min] plain GrowPatch 106 cases
+--- plain 0139_w057__07_extend_side_k40_s320__L0 (0, 362 s)
+G 0139_w057__07_extend_side_k40_s320__L0: ok 357 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w056__07_extend_side_k40_s320__L0 (0, 373 s)
+G 0139_w056__07_extend_side_k40_s320__L0: ok 368 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w057__07_extend_side_k40_s320__L1 (0, 417 s)
+G 0139_w057__07_extend_side_k40_s320__L1: ok 413 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__07_extend_side_k40_s320__L1 (0, 422 s)
+G 0139_w058__07_extend_side_k40_s320__L1: ok 417 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__11_context_side_k80_s160__L1 (0, 170 s)
+G 0139_w058__11_context_side_k80_s160__L1: ok 165 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__05_extend_side_k64_s160__L1 (0, 141 s)
+G 0139_w058__05_extend_side_k64_s160__L1: ok 136 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w056__05_extend_side_k64_s160__L1 (0, 152 s)
+G 0139_w056__05_extend_side_k64_s160__L1: ok 147 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__07_extend_side_k40_s320__L0 (0, 319 s)
+G 0139_w058__07_extend_side_k40_s320__L0: ok 314 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  33.4 min]    plain GrowPatch 8 of 106
+--- plain 0139_w057__11_context_side_k80_s160__L1 (0, 164 s)
+G 0139_w057__11_context_side_k80_s160__L1: ok 159 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w057__05_extend_side_k64_s160__L0 (0, 139 s)
+G 0139_w057__05_extend_side_k64_s160__L0: ok 134 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w056__05_extend_side_k64_s160__L0 (0, 146 s)
+G 0139_w056__05_extend_side_k64_s160__L0: ok 142 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__06_extend_side_k40_s160__L2 (0, 147 s)
+G 0139_w059__06_extend_side_k40_s160__L2: ok 142 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__05_extend_side_k64_s160__L2 (0, 159 s)
+G 0139_w058__05_extend_side_k64_s160__L2: ok 154 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__05_extend_side_k64_s160__L2 (0, 182 s)
+G 0139_w059__05_extend_side_k64_s160__L2: ok 177 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__11_context_side_k80_s160__L1 (0, 212 s)
+G 0139_w059__11_context_side_k80_s160__L1: ok 207 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__05_extend_side_k64_s160__L0 (0, 123 s)
+G 0139_w058__05_extend_side_k64_s160__L0: ok 118 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  37.9 min]    plain GrowPatch 16 of 106
+--- plain 0139_w056__10_context_side_k20_s160__L2 (0, 114 s)
+G 0139_w056__10_context_side_k20_s160__L2: ok 109 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w057__10_context_side_k20_s160__L0 (0, 90 s)
+G 0139_w057__10_context_side_k20_s160__L0: ok 86 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__06_extend_side_k40_s160__L1 (0, 121 s)
+G 0139_w059__06_extend_side_k40_s160__L1: ok 116 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w056__09_context_side_k10_s160__L1 (0, 90 s)
+G 0139_w056__09_context_side_k10_s160__L1: ok 85 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w056__10_context_side_k20_s160__L0 (0, 88 s)
+G 0139_w056__10_context_side_k20_s160__L0: ok 83 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w057__10_context_side_k20_s160__L1 (0, 91 s)
+G 0139_w057__10_context_side_k20_s160__L1: ok 87 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__10_context_side_k20_s160__L2 (0, 95 s)
+G 0139_w058__10_context_side_k20_s160__L2: ok 91 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__10_context_side_k20_s160__L0 (0, 79 s)
+G 0139_w058__10_context_side_k20_s160__L0: ok 74 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  40.8 min]    plain GrowPatch 24 of 106
+--- plain 0139_w058__09_context_side_k10_s160__L1 (0, 82 s)
+G 0139_w058__09_context_side_k10_s160__L1: ok 77 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w057__04_extend_side_k64_s80__L2 (0, 76 s)
+G 0139_w057__04_extend_side_k64_s80__L2: ok 71 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__04_extend_side_k64_s80__L1 (0, 72 s)
+G 0139_w059__04_extend_side_k64_s80__L1: ok 67 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__10_context_side_k20_s160__L1 (0, 92 s)
+G 0139_w058__10_context_side_k20_s160__L1: ok 88 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w057__08_context_side_k5_s160__L1 (0, 73 s)
+G 0139_w057__08_context_side_k5_s160__L1: ok 68 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__06_extend_side_k40_s160__L0 (0, 97 s)
+G 0139_w058__06_extend_side_k40_s160__L0: ok 92 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__08_context_side_k5_s160__L1 (0, 82 s)
+G 0139_w059__08_context_side_k5_s160__L1: ok 78 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__04_extend_side_k64_s80__L2 (0, 75 s)
+G 0139_w059__04_extend_side_k64_s80__L2: ok 71 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  43.4 min]    plain GrowPatch 32 of 106
+--- plain 0139_w058__08_context_side_k5_s160__L1 (0, 76 s)
+G 0139_w058__08_context_side_k5_s160__L1: ok 72 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w056__04_extend_side_k40_s40__L1 (0, 28 s)
+G 0139_w056__04_extend_side_k40_s40__L1: ok 24 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w056__05_extend_side_k40_s80__L0 (0, 45 s)
+G 0139_w056__05_extend_side_k40_s80__L0: ok 40 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w056__04_extend_side_k40_s40__L0 (0, 25 s)
+G 0139_w056__04_extend_side_k40_s40__L0: ok 21 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w057__04_extend_side_k40_s40__L2 (0, 32 s)
+G 0139_w057__04_extend_side_k40_s40__L2: ok 27 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__03_extend_side_k64_s40__L1 (0, 33 s)
+G 0139_w059__03_extend_side_k64_s40__L1: ok 28 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__03_extend_side_k64_s40__L0 (0, 29 s)
+G 0139_w058__03_extend_side_k64_s40__L0: ok 24 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__09_context_side_k10_s160__L1 (0, 87 s)
+G 0139_w059__09_context_side_k10_s160__L1: ok 82 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  44.8 min]    plain GrowPatch 40 of 106
+--- plain 0139_w056__03_extend_side_k64_s40__L0 (0, 30 s)
+G 0139_w056__03_extend_side_k64_s40__L0: ok 26 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__04_extend_side_k40_s40__L0 (0, 26 s)
+G 0139_w058__04_extend_side_k40_s40__L0: ok 21 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__04_extend_side_k40_s40__L2 (0, 33 s)
+G 0139_w058__04_extend_side_k40_s40__L2: ok 28 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w050__01_extend_side_k40_s160__L0 (0, 136 s)
+G 0139_w050__01_extend_side_k40_s160__L0: ok 129 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w050__01_extend_side_k40_s160__L1 (0, 141 s)
+G 0139_w050__01_extend_side_k40_s160__L1: ok 130 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w050__02_context_side_k20_s160__L0 (0, 98 s)
+G 0139_w050__02_context_side_k20_s160__L0: ok 93 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w050__02_context_side_k20_s160__L1 (0, 104 s)
+G 0139_w050__02_context_side_k20_s160__L1: ok 100 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  49.2 min]    plain GrowPatch 48 of 106
+--- plain 0139_w051__01_extend_side_k40_s160__L0 (0, 113 s)
+G 0139_w051__01_extend_side_k40_s160__L0: ok 108 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w050__03_extend_side_k40_s320__L0 (0, 404 s)
+G 0139_w050__03_extend_side_k40_s320__L0: ok 399 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w051__01_extend_side_k40_s160__L1 (0, 138 s)
+G 0139_w051__01_extend_side_k40_s160__L1: ok 134 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w052__03_extend_side_k40_s320__L0 (0, 404 s)
+G 0139_w052__03_extend_side_k40_s320__L0: ok 397 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w051__02_context_side_k20_s160__L0 (0, 93 s)
+G 0139_w051__02_context_side_k20_s160__L0: ok 89 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w051__02_context_side_k20_s160__L1 (0, 115 s)
+G 0139_w051__02_context_side_k20_s160__L1: ok 111 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w052__01_extend_side_k40_s160__L1 (0, 110 s)
+G 0139_w052__01_extend_side_k40_s160__L1: ok 105 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w052__01_extend_side_k40_s160__L0 (0, 119 s)
+G 0139_w052__01_extend_side_k40_s160__L0: ok 115 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  53.5 min]    plain GrowPatch 56 of 106
+--- plain 0139_w052__02_context_side_k20_s160__L0 (0, 91 s)
+G 0139_w052__02_context_side_k20_s160__L0: ok 86 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w052__02_context_side_k20_s160__L1 (0, 93 s)
+G 0139_w052__02_context_side_k20_s160__L1: ok 89 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w053__01_extend_side_k40_s160__L1 (0, 136 s)
+G 0139_w053__01_extend_side_k40_s160__L1: ok 131 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w053__01_extend_side_k40_s160__L0 (0, 145 s)
+G 0139_w053__01_extend_side_k40_s160__L0: ok 140 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w053__02_context_side_k20_s160__L0 (0, 123 s)
+G 0139_w053__02_context_side_k20_s160__L0: ok 118 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w051__00_extend_side_k40_s80__L0 (0, 50 s)
+G 0139_w051__00_extend_side_k40_s80__L0: ok 44 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w050__00_extend_side_k40_s80__L0 (0, 63 s)
+G 0139_w050__00_extend_side_k40_s80__L0: ok 52 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w050__00_extend_side_k40_s80__L1 (0, 62 s)
+G 0139_w050__00_extend_side_k40_s80__L1: ok 50 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  56.9 min]    plain GrowPatch 64 of 106
+--- plain 0139_w053__02_context_side_k20_s160__L1 (0, 118 s)
+G 0139_w053__02_context_side_k20_s160__L1: ok 113 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w052__00_extend_side_k40_s80__L0 (0, 47 s)
+G 0139_w052__00_extend_side_k40_s80__L0: ok 42 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w051__00_extend_side_k40_s80__L1 (0, 51 s)
+G 0139_w051__00_extend_side_k40_s80__L1: ok 47 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w052__00_extend_side_k40_s80__L1 (0, 49 s)
+G 0139_w052__00_extend_side_k40_s80__L1: ok 45 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w053__00_extend_side_k40_s80__L0 (0, 53 s)
+G 0139_w053__00_extend_side_k40_s80__L0: ok 48 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w053__00_extend_side_k40_s80__L1 (0, 59 s)
+G 0139_w053__00_extend_side_k40_s80__L1: ok 54 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__02_fill_ring_k64_s250__L2 (0, 247 s)
+G 0139_w058__02_fill_ring_k64_s250__L2: ok 242 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w057__03_fill_ring_k20_s250__L0 (0, 209 s)
+G 0139_w057__03_fill_ring_k20_s250__L0: ok 204 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  62.1 min]    plain GrowPatch 72 of 106
+--- plain 0139_w058__02_fill_ring_k64_s250__L1 (0, 270 s)
+G 0139_w058__02_fill_ring_k64_s250__L1: ok 265 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__02_fill_ring_k64_s250__L2 (0, 294 s)
+G 0139_w059__02_fill_ring_k64_s250__L2: ok 289 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w057__13_context_patches_k20_s160__L2 (0, 150 s)
+G 0139_w057__13_context_patches_k20_s160__L2: ok 146 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__03_fill_ring_k20_s250__L2 (0, 214 s)
+G 0139_w058__03_fill_ring_k20_s250__L2: ok 210 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__03_fill_ring_k20_s250__L0 (0, 213 s)
+G 0139_w059__03_fill_ring_k20_s250__L0: ok 208 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__02_fill_ring_k64_s250__L0 (0, 281 s)
+G 0139_w059__02_fill_ring_k64_s250__L0: ok 276 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w057__01_fill_ring_k64_s160__L2 (0, 123 s)
+G 0139_w057__01_fill_ring_k64_s160__L2: ok 118 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__13_context_patches_k20_s160__L2 (0, 184 s)
+G 0139_w058__13_context_patches_k20_s160__L2: ok 179 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  67.7 min]    plain GrowPatch 80 of 106
+--- plain 0139_w056__13_context_patches_k20_s160__L0 (0, 126 s)
+G 0139_w056__13_context_patches_k20_s160__L0: ok 122 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__13_context_patches_k20_s160__L1 (0, 119 s)
+G 0139_w059__13_context_patches_k20_s160__L1: ok 114 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w057__12_context_between_k20_s160__L2 (0, 111 s)
+G 0139_w057__12_context_between_k20_s160__L2: ok 106 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w056__01_fill_ring_k64_s160__L0 (0, 111 s)
+G 0139_w056__01_fill_ring_k64_s160__L0: ok 106 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__01_fill_ring_k64_s160__L1 (0, 107 s)
+G 0139_w058__01_fill_ring_k64_s160__L1: ok 102 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w057__13_context_patches_k20_s160__L1 (0, 110 s)
+G 0139_w057__13_context_patches_k20_s160__L1: ok 105 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__02_fill_ring_k20_s160__L0 (0, 100 s)
+G 0139_w059__02_fill_ring_k20_s160__L0: ok 96 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w056__02_fill_ring_k20_s160__L2 (0, 110 s)
+G 0139_w056__02_fill_ring_k20_s160__L2: ok 106 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  71.4 min]    plain GrowPatch 88 of 106
+--- plain 0139_w058__12_context_between_k20_s160__L2 (0, 103 s)
+G 0139_w058__12_context_between_k20_s160__L2: ok 98 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w056__02_fill_ring_k20_s160__L0 (0, 92 s)
+G 0139_w056__02_fill_ring_k20_s160__L0: ok 87 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__02_fill_ring_k20_s160__L1 (0, 96 s)
+G 0139_w058__02_fill_ring_k20_s160__L1: ok 92 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__02_fill_ring_k20_s160__L1 (0, 98 s)
+G 0139_w059__02_fill_ring_k20_s160__L1: ok 93 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__02_fill_ring_k20_s160__L2 (0, 107 s)
+G 0139_w059__02_fill_ring_k20_s160__L2: ok 102 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__12_context_between_k20_s160__L1 (0, 102 s)
+G 0139_w059__12_context_between_k20_s160__L1: ok 97 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w056__00_fill_ring_k64_s80__L2 (0, 55 s)
+G 0139_w056__00_fill_ring_k64_s80__L2: ok 50 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w057__00_fill_ring_k64_s80__L0 (0, 49 s)
+G 0139_w057__00_fill_ring_k64_s80__L0: ok 44 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  73.9 min]    plain GrowPatch 96 of 106
+--- plain 0139_w058__00_fill_ring_k64_s80__L2 (0, 46 s)
+G 0139_w058__00_fill_ring_k64_s80__L2: ok 41 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w057__00_fill_ring_k64_s80__L1 (0, 45 s)
+G 0139_w057__00_fill_ring_k64_s80__L1: ok 41 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__01_fill_ring_k20_s80__L0 (0, 39 s)
+G 0139_w059__01_fill_ring_k20_s80__L0: ok 35 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w056__00_fill_ring_k64_s80__L1 (0, 45 s)
+G 0139_w056__00_fill_ring_k64_s80__L1: ok 40 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__00_fill_ring_k20_s40__L2 (0, 19 s)
+G 0139_w058__00_fill_ring_k20_s40__L2: ok 15 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__00_fill_ring_k64_s80__L0 (0, 39 s)
+G 0139_w058__00_fill_ring_k64_s80__L0: ok 34 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w057__01_fill_ring_k20_s80__L0 (0, 36 s)
+G 0139_w057__01_fill_ring_k20_s80__L0: ok 32 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w058__00_fill_ring_k20_s40__L0 (0, 14 s)
+G 0139_w058__00_fill_ring_k20_s40__L0: ok 10 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  75.1 min]    plain GrowPatch 104 of 106
+--- plain 0139_w058__01_fill_ring_k20_s80__L1 (0, 35 s)
+G 0139_w058__01_fill_ring_k20_s80__L1: ok 31 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- plain 0139_w059__00_fill_ring_k20_s40__L2 (0, 16 s)
+G 0139_w059__00_fill_ring_k20_s40__L2: ok 12 s
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[  75.2 min]    plain GrowPatch 106 of 106
+[  75.2 min] plain GrowPatch finished: 106 of 106
+[  75.2 min] our methods, practice sheets 26 cases
+--- ours 0139_w050__01_extend_side_k40_s160__L0 (0, 986 s)
+0139_w050__01_extend_side_k40_s160__L0: done in 982 s, growing 353 s; agreed part by round [0.9902], on-map part [0.9902]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w050__02_context_side_k20_s160__L0 (0, 708 s)
+0139_w050__02_context_side_k20_s160__L0: done in 704 s, growing 272 s; agreed part by round [0.9827], on-map part [0.9899]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w050__01_extend_side_k40_s160__L1 (0, 1829 s)
+0139_w050__01_extend_side_k40_s160__L1: done in 1824 s, growing 1152 s; agreed part by round [0.7061, 0.8757, 0.9203], on-map part [0.7858, 0.8483, 0.8644]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w050__02_context_side_k20_s160__L1 (0, 1359 s)
+0139_w050__02_context_side_k20_s160__L1: done in 1355 s, growing 914 s; agreed part by round [0.6942, 0.8703, 0.9304], on-map part [0.7745, 0.8358, 0.8679]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w051__01_extend_side_k40_s160__L0 (0, 1294 s)
+0139_w051__01_extend_side_k40_s160__L0: done in 1287 s, growing 663 s; agreed part by round [0.9701, 0.9963], on-map part [0.9348, 0.9787, 0.9793]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w051__02_context_side_k20_s160__L0 (0, 846 s)
+0139_w051__02_context_side_k20_s160__L0: done in 842 s, growing 418 s; agreed part by round [0.9792, 0.9964], on-map part [0.9536, 0.9851]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w050__03_extend_side_k40_s320__L0 (0, 5017 s)
+0139_w050__03_extend_side_k40_s320__L0: done in 5013 s, growing 1644 s; agreed part by round [0.9535, 0.9956], on-map part [0.9732, 0.9884]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w052__03_extend_side_k40_s320__L0 (0, 5689 s)
+0139_w052__03_extend_side_k40_s320__L0: done in 5685 s, growing 2282 s; agreed part by round [0.8299, 0.9372, 0.9665], on-map part [0.9133, 0.9472, 0.9546]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 170.0 min]    our methods, practice sheets 8 of 26
+--- ours 0139_w051__01_extend_side_k40_s160__L1 (0, 2695 s)
+0139_w051__01_extend_side_k40_s160__L1: done in 2691 s, growing 2002 s; agreed part by round [0.4537, 0.7652, 0.8744], on-map part [0.186, 0.5073, 0.7933]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w051__02_context_side_k20_s160__L1 (0, 2087 s)
+0139_w051__02_context_side_k20_s160__L1: done in 2082 s, growing 1589 s; agreed part by round [0.3951, 0.6665, 0.8061], on-map part [0.2506, 0.5299, 0.6902]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w052__01_extend_side_k40_s160__L0 (0, 1403 s)
+0139_w052__01_extend_side_k40_s160__L0: done in 1399 s, growing 769 s; agreed part by round [0.8963, 0.9701, 0.9848], on-map part [0.9018, 0.9463, 0.9506]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w052__02_context_side_k20_s160__L0 (0, 1015 s)
+0139_w052__02_context_side_k20_s160__L0: done in 1010 s, growing 565 s; agreed part by round [0.7811, 0.9506, 0.9799], on-map part [0.9091, 0.9457, 0.9518]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w052__01_extend_side_k40_s160__L1 (0, 1153 s)
+0139_w052__01_extend_side_k40_s160__L1: done in 1148 s, growing 545 s; agreed part by round [0.9793, 0.9878], on-map part [0.9652, 0.989]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w052__02_context_side_k20_s160__L1 (0, 872 s)
+0139_w052__02_context_side_k20_s160__L1: done in 868 s, growing 438 s; agreed part by round [0.9601, 0.9917], on-map part [0.9506, 0.9762, 0.9762]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w053__02_context_side_k20_s160__L1 (0, 1446 s)
+0139_w053__02_context_side_k20_s160__L1: done in 1441 s, growing 951 s; agreed part by round [0.8804, 0.9482, 0.9619], on-map part [0.5598, 0.8828, 0.8977]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w053__01_extend_side_k40_s160__L1 (0, 1730 s)
+0139_w053__01_extend_side_k40_s160__L1: done in 1726 s, growing 1059 s; agreed part by round [0.6628, 0.9963], on-map part [0.8841, 0.9055, 0.925]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 216.8 min]    our methods, practice sheets 16 of 26
+--- ours 0139_w053__02_context_side_k20_s160__L0 (0, 1725 s)
+0139_w053__02_context_side_k20_s160__L0: done in 1721 s, growing 1269 s; agreed part by round [0.5479, 0.7377, 0.8412], on-map part [0.5645, 0.5985, 0.6294]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w050__00_extend_side_k40_s80__L0 (0, 349 s)
+0139_w050__00_extend_side_k40_s80__L0: done in 344 s, growing 236 s; agreed part by round [0.8595, 0.9429, 0.9429], on-map part [1.0]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w053__01_extend_side_k40_s160__L0 (0, 2339 s)
+0139_w053__01_extend_side_k40_s160__L0: done in 2335 s, growing 1697 s; agreed part by round [0.5324, 0.6579, 0.7507], on-map part [0.5818, 0.6234, 0.63]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w051__00_extend_side_k40_s80__L0 (0, 238 s)
+0139_w051__00_extend_side_k40_s80__L0: done in 234 s, growing 134 s; agreed part by round [1.0], on-map part [1.0]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w050__00_extend_side_k40_s80__L1 (0, 658 s)
+0139_w050__00_extend_side_k40_s80__L1: done in 654 s, growing 526 s; agreed part by round [0.8481, 0.8957, 0.9433], on-map part [0.7823, 0.8844, 0.9252]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w052__00_extend_side_k40_s80__L0 (0, 497 s)
+0139_w052__00_extend_side_k40_s80__L0: done in 492 s, growing 367 s; agreed part by round [0.83, 0.9925], on-map part [0.83, 0.85, 0.88]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w052__00_extend_side_k40_s80__L1 (0, 583 s)
+0139_w052__00_extend_side_k40_s80__L1: done in 578 s, growing 420 s; agreed part by round [0.7286, 0.7714, 0.8881], on-map part [0.8119, 0.8667, 0.8929]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w051__00_extend_side_k40_s80__L1 (0, 758 s)
+0139_w051__00_extend_side_k40_s80__L1: done in 753 s, growing 625 s; agreed part by round [0.5262, 0.8214, 0.8905], on-map part [0.3214, 0.6952, 0.7333]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 233.2 min]    our methods, practice sheets 24 of 26
+--- ours 0139_w053__00_extend_side_k40_s80__L1 (0, 484 s)
+0139_w053__00_extend_side_k40_s80__L1: done in 480 s, growing 387 s; agreed part by round [0.7823, 1.0], on-map part [0.6644, 0.7438, 0.7937]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w053__00_extend_side_k40_s80__L0 (0, 610 s)
+0139_w053__00_extend_side_k40_s80__L0: done in 605 s, growing 524 s; agreed part by round [0.6548, 0.7667, 0.7762], on-map part [0.5429, 0.6071, 0.6357]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 237.9 min]    our methods, practice sheets 26 of 26
+[ 237.9 min] our methods, practice sheets finished: 26 of 26
+[ 237.9 min] our methods, test cases 44 cases
+--- ours 0139_w057__07_extend_side_k40_s320__L1 (0, 3517 s)
+0139_w057__07_extend_side_k40_s320__L1: done in 3512 s, growing 1209 s; agreed part by round [0.9903], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w057__07_extend_side_k40_s320__L0 (0, 3669 s)
+0139_w057__07_extend_side_k40_s320__L0: done in 3664 s, growing 1377 s; agreed part by round [0.8812, 0.9631, 0.9887], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__07_extend_side_k40_s320__L0 (0, 3800 s)
+0139_w056__07_extend_side_k40_s320__L0: done in 3795 s, growing 1490 s; agreed part by round [0.925, 0.9745, 0.9808], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__05_extend_side_k64_s160__L1 (0, 1275 s)
+0139_w056__05_extend_side_k64_s160__L1: done in 1270 s, growing 712 s; agreed part by round [0.8604, 0.9732, 0.9744], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__07_extend_side_k40_s320__L1 (0, 5154 s)
+0139_w058__07_extend_side_k40_s320__L1: done in 5149 s, growing 2795 s; agreed part by round [0.6226, 0.8372, 0.9079], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__11_context_side_k80_s160__L1 (0, 1684 s)
+0139_w058__11_context_side_k80_s160__L1: done in 1680 s, growing 983 s; agreed part by round [0.861, 0.9476, 0.9537], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w057__11_context_side_k80_s160__L1 (0, 1189 s)
+0139_w057__11_context_side_k80_s160__L1: done in 1185 s, growing 464 s; agreed part by round [1.0], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__05_extend_side_k64_s160__L1 (0, 1297 s)
+0139_w058__05_extend_side_k64_s160__L1: done in 1292 s, growing 737 s; agreed part by round [0.8994, 0.9646, 0.9738], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 344.1 min]    our methods, test cases 8 of 44
+--- ours 0139_w056__05_extend_side_k64_s160__L0 (0, 1262 s)
+0139_w056__05_extend_side_k64_s160__L0: done in 1257 s, growing 695 s; agreed part by round [0.8862, 0.9637, 0.9756], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__07_extend_side_k40_s320__L0 (0, 3699 s)
+0139_w058__07_extend_side_k40_s320__L0: done in 3693 s, growing 1346 s; agreed part by round [0.9036, 0.9616, 0.9714], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__06_extend_side_k40_s160__L2 (0, 1069 s)
+0139_w059__06_extend_side_k40_s160__L2: done in 1064 s, growing 675 s; agreed part by round [0.8477, 0.9667, 0.9744], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__11_context_side_k80_s160__L1 (0, 1270 s)
+0139_w059__11_context_side_k80_s160__L1: done in 1266 s, growing 558 s; agreed part by round [1.0], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w057__05_extend_side_k64_s160__L0 (0, 1582 s)
+0139_w057__05_extend_side_k64_s160__L0: done in 1577 s, growing 1013 s; agreed part by round [0.8409, 0.9323, 0.9659], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__05_extend_side_k64_s160__L2 (0, 978 s)
+0139_w058__05_extend_side_k64_s160__L2: done in 974 s, growing 408 s; agreed part by round [1.0], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__10_context_side_k20_s160__L2 (0, 554 s)
+0139_w056__10_context_side_k20_s160__L2: done in 549 s, growing 270 s; agreed part by round [1.0], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__05_extend_side_k64_s160__L0 (0, 925 s)
+0139_w058__05_extend_side_k64_s160__L0: done in 921 s, growing 356 s; agreed part by round [0.9875], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 384.8 min]    our methods, test cases 16 of 44
+--- ours 0139_w059__06_extend_side_k40_s160__L1 (0, 710 s)
+0139_w059__06_extend_side_k40_s160__L1: done in 705 s, growing 315 s; agreed part by round [1.0], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__05_extend_side_k64_s160__L2 (0, 1507 s)
+0139_w059__05_extend_side_k64_s160__L2: done in 1502 s, growing 940 s; agreed part by round [0.7915, 0.9201, 0.9518], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w057__10_context_side_k20_s160__L0 (0, 653 s)
+0139_w057__10_context_side_k20_s160__L0: done in 649 s, growing 367 s; agreed part by round [0.8299, 0.9227, 0.9679], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__09_context_side_k10_s160__L1 (0, 617 s)
+0139_w056__09_context_side_k10_s160__L1: done in 613 s, growing 380 s; agreed part by round [0.8159, 0.9512, 0.9634], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w057__10_context_side_k20_s160__L1 (0, 532 s)
+0139_w057__10_context_side_k20_s160__L1: done in 528 s, growing 248 s; agreed part by round [1.0], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__10_context_side_k20_s160__L0 (0, 653 s)
+0139_w056__10_context_side_k20_s160__L0: done in 649 s, growing 368 s; agreed part by round [0.8756, 0.947, 0.9726], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__10_context_side_k20_s160__L2 (0, 545 s)
+0139_w058__10_context_side_k20_s160__L2: done in 540 s, growing 259 s; agreed part by round [0.9946], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w057__04_extend_side_k64_s80__L2 (0, 312 s)
+0139_w057__04_extend_side_k64_s80__L2: done in 307 s, growing 214 s; agreed part by round [1.0], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 402.4 min]    our methods, test cases 24 of 44
+--- ours 0139_w058__10_context_side_k20_s160__L0 (0, 496 s)
+0139_w058__10_context_side_k20_s160__L0: done in 492 s, growing 211 s; agreed part by round [0.9911], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__09_context_side_k10_s160__L1 (0, 587 s)
+0139_w058__09_context_side_k10_s160__L1: done in 583 s, growing 347 s; agreed part by round [0.8628, 0.9689, 0.9793], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__04_extend_side_k64_s80__L1 (0, 344 s)
+0139_w059__04_extend_side_k64_s80__L1: done in 340 s, growing 248 s; agreed part by round [0.9762, 1.0], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w057__08_context_side_k5_s160__L1 (0, 419 s)
+0139_w057__08_context_side_k5_s160__L1: done in 415 s, growing 202 s; agreed part by round [1.0], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__10_context_side_k20_s160__L1 (0, 710 s)
+0139_w058__10_context_side_k20_s160__L1: done in 706 s, growing 423 s; agreed part by round [0.8983, 0.9607, 0.9703], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__08_context_side_k5_s160__L1 (0, 422 s)
+0139_w059__08_context_side_k5_s160__L1: done in 418 s, growing 204 s; agreed part by round [0.9951], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__06_extend_side_k40_s160__L0 (0, 664 s)
+0139_w058__06_extend_side_k40_s160__L0: done in 659 s, growing 263 s; agreed part by round [0.9878], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__04_extend_side_k64_s80__L2 (0, 489 s)
+0139_w059__04_extend_side_k64_s80__L2: done in 485 s, growing 391 s; agreed part by round [0.8643, 0.9595, 0.9667], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 418.4 min]    our methods, test cases 32 of 44
+--- ours 0139_w056__04_extend_side_k40_s40__L1 (0, 84 s)
+0139_w056__04_extend_side_k40_s40__L1: done in 80 s, growing 69 s; agreed part by round [1.0], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__08_context_side_k5_s160__L1 (0, 538 s)
+0139_w058__08_context_side_k5_s160__L1: done in 533 s, growing 322 s; agreed part by round [0.8939, 0.9451, 0.9543], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__05_extend_side_k40_s80__L0 (0, 274 s)
+0139_w056__05_extend_side_k40_s80__L0: done in 269 s, growing 214 s; agreed part by round [0.881, 0.919, 0.9452], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__04_extend_side_k40_s40__L0 (0, 101 s)
+0139_w056__04_extend_side_k40_s40__L0: done in 97 s, growing 86 s; agreed part by round [0.88, 0.88], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w057__04_extend_side_k40_s40__L2 (0, 96 s)
+0139_w057__04_extend_side_k40_s40__L2: done in 91 s, growing 80 s; agreed part by round [1.0], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__09_context_side_k10_s160__L1 (0, 465 s)
+0139_w059__09_context_side_k10_s160__L1: done in 461 s, growing 225 s; agreed part by round [0.9884], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__03_extend_side_k64_s40__L1 (0, 110 s)
+0139_w059__03_extend_side_k64_s40__L1: done in 106 s, growing 83 s; agreed part by round [1.0], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__03_extend_side_k64_s40__L0 (0, 103 s)
+0139_w058__03_extend_side_k64_s40__L0: done in 99 s, growing 76 s; agreed part by round [1.0], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 423.3 min]    our methods, test cases 40 of 44
+--- ours 0139_w059__04_extend_side_k40_s40__L0 (0, 5 s)
+0139_w059__04_extend_side_k40_s40__L0 already done
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__04_extend_side_k40_s40__L0 (0, 62 s)
+0139_w058__04_extend_side_k40_s40__L0: done in 57 s, growing 46 s; agreed part by round [1.0], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__03_extend_side_k64_s40__L0 (0, 182 s)
+0139_w056__03_extend_side_k64_s40__L0: done in 177 s, growing 158 s; agreed part by round [0.8727, 0.8727], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__04_extend_side_k40_s40__L2 (0, 105 s)
+0139_w058__04_extend_side_k40_s40__L2: done in 101 s, growing 90 s; agreed part by round [0.9421, 1.0], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 424.7 min]    our methods, test cases 44 of 44
+[ 424.7 min] our methods, test cases finished: 44 of 44
+[ 424.7 min] control: plain GrowPatch against published, 44 cases, mean difference 0.00 points
+[ 424.7 min] map-guided method, test cases 44 cases
+--- ours 0139_w057__07_extend_side_k40_s320__L1 (0, 1378 s)
+0139_w057__07_extend_side_k40_s320__L1: done in 1374 s, growing 0 s; agreed part by round [0.9903], on-map part [0.996]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w057__07_extend_side_k40_s320__L0 (0, 1927 s)
+0139_w057__07_extend_side_k40_s320__L0: done in 1922 s, growing 469 s; agreed part by round [0.8812, 0.9631, 0.9887], on-map part [0.9017, 0.9221, 0.9278]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__07_extend_side_k40_s320__L0 (0, 2027 s)
+0139_w056__07_extend_side_k40_s320__L0: done in 2022 s, growing 546 s; agreed part by round [0.925, 0.9745, 0.9808], on-map part [0.9198, 0.9431, 0.9508]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__05_extend_side_k64_s160__L1 (0, 765 s)
+0139_w056__05_extend_side_k64_s160__L1: done in 760 s, growing 333 s; agreed part by round [0.8604, 0.9732, 0.9744], on-map part [0.8976, 0.9262, 0.9335]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__07_extend_side_k40_s320__L1 (0, 2931 s)
+0139_w058__07_extend_side_k40_s320__L1: done in 2926 s, growing 1398 s; agreed part by round [0.6226, 0.8372, 0.9079], on-map part [0.7927, 0.8342, 0.8469]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__11_context_side_k80_s160__L1 (0, 1069 s)
+0139_w058__11_context_side_k80_s160__L1: done in 1065 s, growing 556 s; agreed part by round [0.861, 0.9476, 0.9537], on-map part [0.8799, 0.928, 0.9402]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w057__11_context_side_k80_s160__L1 (0, 453 s)
+0139_w057__11_context_side_k80_s160__L1: done in 449 s, growing 0 s; agreed part by round [1.0], on-map part [1.0]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__07_extend_side_k40_s320__L0 (0, 2077 s)
+0139_w058__07_extend_side_k40_s320__L0: done in 2072 s, growing 669 s; agreed part by round [0.9036, 0.9616, 0.9714], on-map part [0.8038, 0.8172, 0.829]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 482.3 min]    map-guided method, test cases 8 of 44
+--- ours 0139_w058__05_extend_side_k64_s160__L1 (0, 839 s)
+0139_w058__05_extend_side_k64_s160__L1: done in 835 s, growing 408 s; agreed part by round [0.8994, 0.9646, 0.9738], on-map part [0.8793, 0.9634, 0.9787]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__05_extend_side_k64_s160__L0 (0, 721 s)
+0139_w056__05_extend_side_k64_s160__L0: done in 716 s, growing 298 s; agreed part by round [0.8862, 0.9637, 0.9756], on-map part [0.9106, 0.9581, 0.9706]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w057__05_extend_side_k64_s160__L0 (0, 712 s)
+0139_w057__05_extend_side_k64_s160__L0: done in 708 s, growing 314 s; agreed part by round [0.8409, 0.9323, 0.9659], on-map part [0.9018, 0.9524, 0.9884]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__06_extend_side_k40_s160__L2 (0, 660 s)
+0139_w059__06_extend_side_k40_s160__L2: done in 656 s, growing 354 s; agreed part by round [0.8477, 0.9667, 0.9744], on-map part [0.8775, 0.9435, 0.9471]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__05_extend_side_k64_s160__L2 (0, 401 s)
+0139_w058__05_extend_side_k64_s160__L2: done in 396 s, growing 0 s; agreed part by round [1.0], on-map part [1.0]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__11_context_side_k80_s160__L1 (0, 673 s)
+0139_w059__11_context_side_k80_s160__L1: done in 668 s, growing 190 s; agreed part by round [1.0], on-map part [0.9744, 0.9799]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__10_context_side_k20_s160__L2 (0, 210 s)
+0139_w056__10_context_side_k20_s160__L2: done in 205 s, growing 0 s; agreed part by round [1.0], on-map part [1.0]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__06_extend_side_k40_s160__L1 (0, 376 s)
+0139_w059__06_extend_side_k40_s160__L1: done in 372 s, growing 96 s; agreed part by round [1.0], on-map part [0.9732, 1.0]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 502.7 min]    map-guided method, test cases 16 of 44
+--- ours 0139_w057__10_context_side_k20_s160__L0 (0, 365 s)
+0139_w057__10_context_side_k20_s160__L0: done in 361 s, growing 149 s; agreed part by round [0.8299, 0.9227, 0.9679], on-map part [0.9078, 0.959, 0.9994]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__05_extend_side_k64_s160__L0 (0, 724 s)
+0139_w058__05_extend_side_k64_s160__L0: done in 719 s, growing 329 s; agreed part by round [0.9875], on-map part [0.8864, 0.9054, 0.9108]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__09_context_side_k10_s160__L1 (0, 331 s)
+0139_w056__09_context_side_k10_s160__L1: done in 326 s, growing 142 s; agreed part by round [0.8159, 0.9512, 0.9634], on-map part [0.8579, 0.928, 0.9299]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__05_extend_side_k64_s160__L2 (0, 917 s)
+0139_w059__05_extend_side_k64_s160__L2: done in 913 s, growing 481 s; agreed part by round [0.7915, 0.9201, 0.9518], on-map part [0.8774, 0.9482, 0.9506]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__10_context_side_k20_s160__L0 (0, 326 s)
+0139_w056__10_context_side_k20_s160__L0: done in 321 s, growing 113 s; agreed part by round [0.8756, 0.947, 0.9726], on-map part [0.9183, 0.9561, 0.9616]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w057__10_context_side_k20_s160__L1 (0, 196 s)
+0139_w057__10_context_side_k20_s160__L1: done in 191 s, growing 0 s; agreed part by round [1.0], on-map part [1.0]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w057__04_extend_side_k64_s80__L2 (0, 112 s)
+0139_w057__04_extend_side_k64_s80__L2: done in 107 s, growing 0 s; agreed part by round [1.0], on-map part [1.0]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__10_context_side_k20_s160__L2 (0, 206 s)
+0139_w058__10_context_side_k20_s160__L2: done in 202 s, growing 0 s; agreed part by round [0.9946], on-map part [1.0]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 511.7 min]    map-guided method, test cases 24 of 44
+--- ours 0139_w058__09_context_side_k10_s160__L1 (0, 320 s)
+0139_w058__09_context_side_k10_s160__L1: done in 315 s, growing 124 s; agreed part by round [0.8628, 0.9689, 0.9793], on-map part [0.886, 0.9677, 0.9744]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__10_context_side_k20_s160__L0 (0, 369 s)
+0139_w058__10_context_side_k20_s160__L0: done in 365 s, growing 162 s; agreed part by round [0.9911], on-map part [0.8834, 0.8977, 0.9054]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__04_extend_side_k64_s80__L1 (0, 255 s)
+0139_w059__04_extend_side_k64_s80__L1: done in 251 s, growing 139 s; agreed part by round [0.9762, 1.0], on-map part [0.8929, 0.9119, 0.9238]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w057__08_context_side_k5_s160__L1 (0, 163 s)
+0139_w057__08_context_side_k5_s160__L1: done in 159 s, growing 0 s; agreed part by round [1.0], on-map part [1.0]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__10_context_side_k20_s160__L1 (0, 422 s)
+0139_w058__10_context_side_k20_s160__L1: done in 418 s, growing 183 s; agreed part by round [0.8983, 0.9607, 0.9703], on-map part [0.8876, 0.9726, 0.9792]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__08_context_side_k5_s160__L1 (0, 204 s)
+0139_w059__08_context_side_k5_s160__L1: done in 200 s, growing 38 s; agreed part by round [0.9951], on-map part [0.9738, 0.9799]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__04_extend_side_k64_s80__L2 (0, 255 s)
+0139_w059__04_extend_side_k64_s80__L2: done in 251 s, growing 147 s; agreed part by round [0.8643, 0.9595, 0.9667], on-map part [0.8333, 1.0]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__09_context_side_k10_s160__L1 (0, 172 s)
+0139_w059__09_context_side_k10_s160__L1: done in 167 s, growing 0 s; agreed part by round [0.9884], on-map part [1.0]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 522.2 min]    map-guided method, test cases 32 of 44
+--- ours 0139_w058__08_context_side_k5_s160__L1 (0, 286 s)
+0139_w058__08_context_side_k5_s160__L1: done in 281 s, growing 108 s; agreed part by round [0.8939, 0.9451, 0.9543], on-map part [0.8872, 0.9439, 0.9585]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__06_extend_side_k40_s160__L0 (0, 514 s)
+0139_w058__06_extend_side_k40_s160__L0: done in 509 s, growing 225 s; agreed part by round [0.9878], on-map part [0.889, 0.8994, 0.9061]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__05_extend_side_k40_s80__L0 (0, 171 s)
+0139_w056__05_extend_side_k40_s80__L0: done in 166 s, growing 90 s; agreed part by round [0.881, 0.919, 0.9452], on-map part [0.881, 0.9143, 0.9167]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__04_extend_side_k40_s40__L0 (0, 99 s)
+0139_w056__04_extend_side_k40_s40__L0: done in 95 s, growing 61 s; agreed part by round [0.88, 0.88], on-map part [0.92, 0.96, 0.96]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__03_extend_side_k64_s40__L0 (0, 29 s)
+0139_w058__03_extend_side_k64_s40__L0: done in 24 s, growing 0 s; agreed part by round [1.0], on-map part [1.0]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__04_extend_side_k40_s40__L1 (0, 158 s)
+0139_w056__04_extend_side_k40_s40__L1: done in 154 s, growing 107 s; agreed part by round [1.0], on-map part [0.7521, 0.9752, 0.9835]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w057__04_extend_side_k40_s40__L2 (0, 138 s)
+0139_w057__04_extend_side_k40_s40__L2: done in 133 s, growing 95 s; agreed part by round [1.0], on-map part [0.84, 0.97, 0.97]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__04_extend_side_k40_s40__L0 (0, 24 s)
+0139_w058__04_extend_side_k40_s40__L0: done in 19 s, growing 0 s; agreed part by round [1.0], on-map part [1.0]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 525.7 min]    map-guided method, test cases 40 of 44
+--- ours 0139_w059__04_extend_side_k40_s40__L0 (0, 4 s)
+0139_w059__04_extend_side_k40_s40__L0 already done
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__04_extend_side_k40_s40__L2 (0, 74 s)
+0139_w058__04_extend_side_k40_s40__L2: done in 70 s, growing 42 s; agreed part by round [0.9421, 1.0], on-map part [0.8595, 1.0]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__03_extend_side_k64_s40__L1 (0, 195 s)
+0139_w059__03_extend_side_k64_s40__L1: done in 191 s, growing 143 s; agreed part by round [1.0], on-map part [0.6694, 0.719, 0.7355]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w056__03_extend_side_k64_s40__L0 (0, 164 s)
+0139_w056__03_extend_side_k64_s40__L0: done in 159 s, growing 121 s; agreed part by round [0.8727, 0.8727], on-map part [0.8636, 0.9545, 0.9545]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 527.2 min]    map-guided method, test cases 44 of 44
+[ 527.2 min] map-guided method, test cases finished: 44 of 44
+[ 527.2 min] our methods, other cases 36 cases
+--- ours 0139_w057__03_fill_ring_k20_s250__L0 (0, 2060 s)
+0139_w057__03_fill_ring_k20_s250__L0: done in 2056 s, growing 770 s; agreed part by round [0.8511, 0.978, 0.9844], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w058__02_fill_ring_k64_s250__L2 (0, 3944 s)
+0139_w058__02_fill_ring_k64_s250__L2: done in 3939 s, growing 766 s; agreed part by round [0.9725, 0.996], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 592.9 min]    our methods, other cases 8 of 36
+[ 592.9 min]    our methods, other cases 16 of 36
+[ 592.9 min]    our methods, other cases 24 of 36
+[ 592.9 min]    our methods, other cases 32 of 36
+--- ours 0139_w058__02_fill_ring_k64_s250__L1 (0, 4013 s)
+0139_w058__02_fill_ring_k64_s250__L1: done in 4008 s, growing 852 s; agreed part by round [0.9541, 0.9839], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__02_fill_ring_k64_s250__L2 (0, 4197 s)
+0139_w059__02_fill_ring_k64_s250__L2: done in 4192 s, growing 1106 s; agreed part by round [0.7924, 0.9418, 0.9541], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+--- ours 0139_w059__02_fill_ring_k64_s250__L0 (0, 3497 s)
+0139_w059__02_fill_ring_k64_s250__L0: done in 3492 s, growing 927 s; agreed part by round [0.8811, 0.9622, 0.9887], on-map part None
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+
+[ 619.8 min]    our methods, other cases 36 of 36
+[ 619.8 min] our methods, other cases finished: 5 of 36

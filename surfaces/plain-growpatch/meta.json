@@ -1,0 +1,44 @@
+{
+  "area_cm2": 8.246012891457326,
+  "area_vx2": 9408203.283643667,
+  "bbox": [
+    [
+      4453.9443359375,
+      2814.343994140625,
+      8628.5546875
+    ],
+    [
+      6271.04736328125,
+      5148.05126953125,
+      11362.185546875
+    ]
+  ],
+  "elapsed_time_s": 103.270938397,
+  "format": "tifxyz",
+  "max_gen": 75,
+  "scale": [
+    0.05000000074505806,
+    0.05000000074505806
+  ],
+  "seed": [
+    5544.0,
+    4356.0,
+    10500.0
+  ],
+  "source": "vc_grow_seg_from_seed",
+  "target_volume": "m7.zarr",
+  "type": "seg",
+  "uuid": "ab5aea78-afd7-4206-a5ef-e8982dad7d53",
+  "vc_gsfs_mode": "explicit_seed",
+  "vc_gsfs_params": {
+    "cache_size": 1000000000,
+    "generations": 75,
+    "min_area_cm": 0,
+    "mode": "seed",
+    "normal_grid_path": "/home/ubuntu/work/PHerc0813/grids",
+    "step_size": 20,
+    "thread_limit": 4,
+    "voxelsize": 9.362
+  },
+  "vc_gsfs_version": "dev"
+}

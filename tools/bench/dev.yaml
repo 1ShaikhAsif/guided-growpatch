@@ -1,0 +1,42 @@
+# Practice cases for our own choices: four sheets of the same scroll that are NOT in the benchmark (w050-w053). Same format as the benchmark's cases.yaml.
+bucket: s3://vesuvius-challenge-open-data
+seed: 17
+locations: {practice: 2}
+surfaces:
+  - name: 0139_w050
+    set: practice
+    mesh: PHerc0139/segments/20260302000001-w050_2026030220/mesh/20260302000001-on-20250728140407-9.362um-t2.tifxyz
+    volume: PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr
+    pitch_um: 9.362
+    m7: PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.zarr
+    normal_grids: PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids
+    spacing_from: {mesh: PHerc0139/segments/20260306000001-w051_2026030600/mesh/20260306000001-on-20250728140407-9.362um-t2.tifxyz, windings: 1}
+  - name: 0139_w051
+    set: practice
+    mesh: PHerc0139/segments/20260306000001-w051_2026030600/mesh/20260306000001-on-20250728140407-9.362um-t2.tifxyz
+    volume: PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr
+    pitch_um: 9.362
+    m7: PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.zarr
+    normal_grids: PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids
+    spacing_from: {mesh: PHerc0139/segments/20260227000000-w052_2026022705/mesh/20260227000000-on-20250728140407-9.362um-t2.tifxyz, windings: 1}
+  - name: 0139_w052
+    set: practice
+    mesh: PHerc0139/segments/20260227000000-w052_2026022705/mesh/20260227000000-on-20250728140407-9.362um-t2.tifxyz
+    volume: PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr
+    pitch_um: 9.362
+    m7: PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.zarr
+    normal_grids: PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids
+    spacing_from: {mesh: PHerc0139/segments/20260220000000-w053_2026022021/mesh/20260220000000-on-20250728140407-9.362um-t2.tifxyz, windings: 1}
+  - name: 0139_w053
+    set: practice
+    mesh: PHerc0139/segments/20260220000000-w053_2026022021/mesh/20260220000000-on-20250728140407-9.362um-t2.tifxyz
+    volume: PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr
+    pitch_um: 9.362
+    m7: PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.zarr
+    normal_grids: PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.normal-grids
+    spacing_from: {mesh: PHerc0139/segments/20260206000002-w054_2026020617/mesh/20260206000002-on-20250728140407-9.362um-t2.tifxyz, windings: 1}
+cases:
+  - {kind: extend, layout: side, known: 40, size: 80}
+  - {kind: extend, layout: side, known: 40, size: 160}
+  - {kind: context, layout: side, known: 20, size: 160}
+  - {kind: extend, layout: side, known: 40, size: 320}

@@ -1,0 +1,29 @@
+{
+ "hours": 9.5,
+ "commit": "54435f432b755469c4214105037507f667dd18f9",
+ "problems": [],
+ "stages": {
+  "plain GrowPatch": [
+   106,
+   106
+  ],
+  "our methods, practice sheets": [
+   26,
+   26
+  ],
+  "our methods, test cases": [
+   44,
+   44
+  ],
+  "map-guided method, test cases": [
+   44,
+   44
+  ],
+  "our methods, other cases": [
+   5,
+   36
+  ]
+ },
+ "minutes": 619.8,
+ "end": "complete"
+}

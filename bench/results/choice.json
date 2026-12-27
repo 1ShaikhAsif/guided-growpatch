@@ -1,0 +1,116 @@
+{
+ "chosen": "V",
+ "practice": {
+  "G": {
+   "n": 26,
+   "score": 70.35,
+   "minus_G": 0.0,
+   "wrong": 19.68,
+   "failures": 14,
+   "p50": 2.33
+  },
+  "b": {
+   "n": 26,
+   "score": 70.78,
+   "minus_G": 0.43,
+   "wrong": 18.88,
+   "failures": 13,
+   "p50": 2.31
+  },
+  "c": {
+   "n": 26,
+   "score": 69.66,
+   "minus_G": -0.69,
+   "wrong": 21.23,
+   "failures": 15,
+   "p50": 2.45
+  },
+  "d": {
+   "n": 26,
+   "score": 68.71,
+   "minus_G": -1.64,
+   "wrong": 22.33,
+   "failures": 15,
+   "p50": 2.45
+  },
+  "V1": {
+   "n": 26,
+   "score": 70.93,
+   "minus_G": 0.58,
+   "wrong": 19.03,
+   "failures": 13,
+   "p50": 2.29
+  },
+  "V": {
+   "n": 26,
+   "score": 71.73,
+   "minus_G": 1.38,
+   "wrong": 18.62,
+   "failures": 13,
+   "p50": 2.41
+  },
+  "A": {
+   "n": 26,
+   "score": 65.85,
+   "minus_G": -4.5,
+   "wrong": 25.62,
+   "failures": 14,
+   "p50": 2.95
+  },
+  "AF": {
+   "n": 26,
+   "score": 67.77,
+   "minus_G": -2.58,
+   "wrong": 23.25,
+   "failures": 15,
+   "p50": 2.69
+  }
+ },
+ "safer": {
+  "G by V": {
+   "in": {
+    "share_wrong": 13.46,
+    "cells": 632230
+   },
+   "out": {
+    "share_wrong": 51.8,
+    "cells": 33370
+   },
+   "part_vouched_for": 95.0
+  },
+  "V by V": {
+   "in": {
+    "share_wrong": 13.71,
+    "cells": 632230
+   },
+   "out": {
+    "share_wrong": 45.91,
+    "cells": 33370
+   },
+   "part_vouched_for": 95.0
+  },
+  "G by A": {
+   "in": {
+    "share_wrong": 12.32,
+    "cells": 603726
+   },
+   "out": {
+    "share_wrong": 45.28,
+    "cells": 61874
+   },
+   "part_vouched_for": 90.7
+  },
+  "AF by A": {
+   "in": {
+    "share_wrong": 15.85,
+    "cells": 603726
+   },
+   "out": {
+    "share_wrong": 45.83,
+    "cells": 61874
+   },
+   "part_vouched_for": 90.7
+  }
+ },
+ "control": true
+}
