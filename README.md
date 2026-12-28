@@ -29,6 +29,10 @@ The same tool then traced the *next* sheet, starting from the far side of an ope
 
 *Figure 1: both surfaces in the same three CT slices, at a quarter, half and three quarters of the height they share (heights fixed before looking). Plain GrowPatch (orange) leaves the sheet, crosses open space and continues on other layers. The guided surface (blue, after the last cut by eye) stays on the sheet along the gap and stops where it is no longer certain. The hole in the blue line in the middle slice is a real tear: 70 to 150 voxels higher the two parts join into one sheet. In sharp folds the guided surface cuts the corner by roughly 10 voxels.*
 
+![The surfaces laid flat](figures/surface-side-by-side.png)
+
+*Figure 2: the same surfaces laid flat, so that the papyrus fibres can be seen (CT brightness, mean of 2 to 6 voxels in from the mesh; same depth and contrast for all three; no ink model). The blue ring is the shared seed. **Orange:** our automatic check says the surface has left the sheet. Plain GrowPatch runs into folds and gaps there and goes on along other layers, so fibres are visible in the orange part too: a flat picture alone does not show a jump, Figure 1 does. **Blue line:** what we kept of the first sheet after the last cut by eye (415 mm²). Dark patches are open space or missing papyrus.*
+
 ## Public benchmark: no clear gain over plain GrowPatch
 
 We ran the [benchmark by M. Nestorović](https://github.com/nestorvfx/RectoLocalScrollSolvers) (SurfNet, commit 54435f4) on PHerc0139, on its 44 cases that go beyond a known edge. The rules were written down before the run. We chose between our versions on 26 practice cases from other sheets, and opened the test scores only after writing the choice down. These dates are our own; nobody outside witnessed them.
@@ -119,13 +123,24 @@ python tools/pilot/rounds.py grow w $S/sheet2-5-cut a3 3 10
 $CUT surfaces/sheet2-all-kept w/sheet2 --seed 10604 3492 5206 --seams --cut '(r<25)&(c<=58)' '(r<36)&(c>=37)&(c<=53)' '(r<=32)&(c<=20)' '(r<=26)&(c<=36)' '(r>=84)&(c>=21)&(c<=34)' 'r>=133' '(r>=128)&(c<94)' '(r>=102)&(r<114)&(c>=103)' '(r>=113)&(c>=109)' '(r<40)&(c>=101)'
 ```
 
-What we tested in this release (26 December 2026): all five cuts, the gap measurement and the start of sheet 2 reproduce our files exactly, and `check_surface.py` gives the numbers in the first table. `start_from.py` differs from our start in 9 of 5,646 cells, because the tilt check was added later. The steps that call the tracer were not run again: they are the scripts from the original runs with only their help text and argument check changed.
+Figure 2 needs no tracer. It reads about 5 to 10 GB of the public scan into memory piece by piece and saves none of it (about 10 minutes on a small 2-core machine near the data):
+
+```bash
+V="python tools/pilot/surface_view.py"; D="--depths 2 3 4 5 6"
+$V surfaces/plain-growpatch plain.npz --seed 10500 4356 5544 $D
+$V surfaces/sheet1-all-kept sheet1.npz --seed 10500 4356 5544 $D
+$V surfaces/sheet1-trusted sheet1-trusted.npz --seed 10500 4356 5544 $D
+$V surfaces/sheet2-trusted sheet2.npz --seed 10604 3492 5206 $D
+python tools/pilot/surface_figure.py figure2.png plain.npz sheet1.npz sheet1-trusted.npz sheet2.npz
+```
+
+What we tested in this release (26 December 2026): all five cuts, the gap measurement and the start of sheet 2 reproduce our files exactly, and `check_surface.py` gives the numbers in the first table. `start_from.py` differs from our start in 9 of 5,646 cells, because the tilt check was added later. `surface_view.py` (28 December) reads the scan afresh and gives the same areas. The steps that call the tracer were not run again: they are the scripts from the original runs with only their help text and argument check changed.
 
 ## What is in this folder
 
 | | |
 |---|---|
-| `tools/pilot/` | `rounds.py` runs the rounds; `sheet_check.py` and `seams.py` are the checks; `check_surface.py` measures a finished surface; `cut_by_eye.py`, `side_view.py`, `gap_map.py`, `across_start.py`, `start_from.py` are the other steps; `same_slices.py` gives the data for Figure 1; `grow_region.py` makes the plain surface and loads the data |
+| `tools/pilot/` | `rounds.py` runs the rounds; `sheet_check.py` and `seams.py` are the checks; `check_surface.py` measures a finished surface; `cut_by_eye.py`, `side_view.py`, `gap_map.py`, `across_start.py`, `start_from.py` are the other steps; `same_slices.py` gives the data for Figure 1; `surface_view.py` and `surface_figure.py` make Figure 2; `grow_region.py` makes the plain surface and loads the data |
 | `surfaces/` | both sheets, plain GrowPatch, and every step in between, with a short description |
 | `bench/`, `tools/bench/`, `cloud/` | benchmark rules, choice, all scores, code, and the Kaggle notebook that ran it |
 
@@ -156,4 +171,6 @@ We found no public tool with this same loop. We cannot rule out unpublished ones
 
 ## Licence and credit
 
-Code: MIT (`LICENSE`). Surfaces, figure and other files made from the scans: CC BY-NC 4.0 (`LICENSE-DATA.md`). Data: Vesuvius Challenge, CT Scans of Herculaneum Papyri. `tools/seating.py` applies the seating score of neg-0/vesuvius-research (MIT). The code, the cuts by eye and this text were made with an AI assistant (Claude Code), directed by the author.
+Code: MIT (`LICENSE`). Surfaces, figure and other files made from the scans: CC BY-NC 4.0 (`LICENSE-DATA.md`). `tools/seating.py` applies the seating score of neg-0/vesuvius-research (MIT). The code, the cuts by eye and this text were made with an AI assistant (Claude Code), directed by the author.
+
+Scan data: Giorgio Angelotti, Stephen Parsons, Sean Johnson, Elian Rafael Dal Prà, Johannes Rudolph, Paul Tafforeau, Alessandro Mirone, Paul Henderson, Hendrik Schilling, Forrest McDonald, David Josey, Youssef Nader, C. Seth Parker, W. Brent Seales. *Vesuvius Challenge - CT Scans of Herculaneum Papyri.* Vesuvius Challenge.
